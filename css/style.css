@@ -1,0 +1,198 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.header__logo{
+    width: 200px;
+    height: 40px;
+    text-align:center ;
+    display: inline-block;
+
+}
+.container{
+    width: 1140px;
+     background: lightblue;
+    border-radius: 10px;
+    position: relative;
+    margin: 0 auto;
+}
+.menu__element{
+    text-align:justify ;
+    vertical-align: block;
+    display: inline-block;
+    color: blueviolet ;
+   text-decoration: none;
+}
+.menu{
+    display: inline-block;
+    width: 700px;
+}
+.menu__link{
+    text-decoration: none;
+}
+.hero__picture{
+ width: 250px;   
+display:inline-block;
+    
+}
+.header__picture{
+    width: 250px;
+    margin-left: 500px;
+}
+.hero__info{
+    width: 350px;
+    display: inline-block;
+}
+.hero{
+    width: 1140px;
+    height: 360px;
+    background: blueviolet;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.header__button{
+    color: blueviolet ;
+    padding: 20px;
+    display: inline-block;
+    width: 150px;
+}
+.advantages{
+    width: 1140px;
+    height: 240px;
+    background-color: lightgreen;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align:top;
+}
+.delivery__icon{
+    width: 100px;
+    height: 100px;
+  
+}
+.guarantee__icon{
+    width: 100px;
+    height: 100px;
+ 
+}
+.support__icon{
+    width: 100px;
+    height: 100px;
+   
+}
+.delivery{
+   width: 350px;
+    height: 170px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+      text-align: center;
+      margin-top: 10px;
+        
+     
+}
+
+
+.guarantee{
+    width: 350px;
+    height: 170px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+}
+
+
+.support{
+     width: 350px;
+    height: 170px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    
+  
+     align-items: center;
+}
+.bowl__picture{
+    width: 150px;
+}
+.popular__goods{
+    background: lightcoral;
+    width: 1140px;
+    height: 340px;
+    border-radius: 10px;
+    margin-top:  10px;
+    display: inline-block;
+    padding: 20px;
+}
+.toy__picture{
+    width: 125px;
+  
+}
+.bowl__info{
+    width: 300px;
+    display: inline-block;
+}
+.toy{
+    width: 300px;
+    height: 220px;
+    display: inline-block;
+    background: white;
+    border-radius: 10px;
+    vertical-align:top;
+    padding: 10px;
+    
+}
+.scratch{
+    width: 300px;
+    height: 220px;
+    display: inline-block;
+    background: white;
+    border-radius: 10px;
+    vertical-align:top;
+    padding: 10px;
+    
+}
+.scratch__picture{
+    width: 125px;
+}
+.bowl__info{
+    width: 300px;
+    height: 220px;
+    background: white;
+    border-radius: 10px;
+    display: inline-block ;
+    vertical-align:top;
+    padding: 10px;
+    
+}
+
+.aboutus{
+    height: 200px;
+    width: 1140px;
+    padding: 20px;
+    border-radius: 10px;
+    background: yellow;
+}
+.aboutus__picture{
+    width: 250px;
+    display: inline-block;
+}
+.aboutus__info{
+    display: inline-block;
+    width: 400px;
+}
+.footer{
+    background: blueviolet;
+    height: 180px;
+    width: 1140px;
+}
